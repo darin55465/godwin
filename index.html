@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Godwin Liju, Mechanical Engineering student passionate about bikes, gadgets, and machine theories.">
+  <title>Godwin Liju | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.5;
+      background-color: #fefefe;
+      color: #1e1e2a;
+    }
+
+    /* Sticky navigation */
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      background: #0b2b40;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .nav-bar a {
+      color: #f0f7f0;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 0.75rem;
+      border-radius: 40px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-bar a:hover,
+    .nav-bar a:focus {
+      background-color: #e09d32;
+      color: #0b2b40;
+      outline: 2px solid #ffcd94;
+      outline-offset: 2px;
+    }
+
+    .nav-bar .active {
+      background-color: #e09d32;
+      color: #0b2b40;
+      pointer-events: none;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #0b2b40;
+      color: white;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      z-index: 1100;
+    }
+    .skip-link:focus {
+      top: 10px;
+      outline: 2px solid #ffcd94;
+    }
+
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* fixed back-to-top */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #0b2b40;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background 0.2s, transform 0.1s;
+      z-index: 100;
+    }
+    .back-to-top:hover, .back-to-top:focus {
+      background: #e09d32;
+      color: #0b2b40;
+      outline: 2px solid #0b2b40;
+      outline-offset: 2px;
+    }
+
+    footer {
+      background: #e9ecef;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      border-top: 1px solid #ccc;
+    }
+    footer a {
+      color: #0b2b40;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+    footer a:hover, footer a:focus {
+      text-decoration: underline;
+      outline: 1px dotted;
+    }
+
+    /* Responsive media query */
+    @media (max-width: 768px) {
+      .nav-bar {
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+      }
+      .nav-bar a {
+        font-size: 0.9rem;
+      }
+      main {
+        padding: 1.5rem;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .projects-grid {
+        justify-content: center;
+      }
+    }
+
+    button, .btn, input, select, textarea {
+      font-family: inherit;
+    }
+
+    /* Focus outline for accessibility */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #e09d32;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="nav-bar">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero section: flex, vh, vw -->
+    <section class="hero" style="display: flex; align-items: center; gap: 2rem; min-height: 60vh; flex-wrap: wrap; margin-bottom: 3rem;">
+      <div style="flex: 1; min-width: 200px;">
+        <h1 style="font-size: 6vw; line-height: 1.2;">Godwin Liju</h1>
+        <p style="font-size: 3vw; color: #2c5f6e;">Mechanical Engineering student</p>
+        <p style="margin-top: 1rem;">Passionate about bikes, gadgets, and the hidden mechanics of nature. Exploring how things work from engines to ecosystems.</p>
+      </div>
+      <div style="flex: 0 0 auto;">
+        <img src="https://picsum.photos/id/114/300/300" alt="Profile portrait of Godwin Liju, mechanical engineering student" style="border-radius: 50%; width: 200px; height: 200px; object-fit: cover; box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
+      </div>
+    </section>
+
+    <!-- Featured projects section: flexbox cards with hover effects -->
+    <section>
+      <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Featured Projects</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center;">
+        <!-- card 1 -->
+        <div style="background: white; border-radius: 20px; padding: 1.2rem; width: 280px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.25s ease, box-shadow 0.25s; margin-bottom: 1rem;" onmouseenter="this.style.transform='translateY(-8px)'" onmouseleave="this.style.transform='translateY(0)'">
+          <img src="https://picsum.photos/id/20/280/160" alt="motorcycle engine concept" style="width: 100%; border-radius: 16px; height: 160px; object-fit: cover;">
+          <h3 style="margin: 1rem 0 0.5rem;">Bike Gear Efficiency</h3>
+          <p>Analysis of gear ratios and fuel consumption – hands-on prototyping.</p>
+          <div style="margin-top: 0.75rem;"><span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px; font-size:0.8rem;">Python</span> <span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px; font-size:0.8rem;">CAD</span></div>
+        </div>
+        <!-- card 2 -->
+        <div style="background: white; border-radius: 20px; padding: 1.2rem; width: 280px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.25s ease;" onmouseenter="this.style.transform='translateY(-8px)'" onmouseleave="this.style.transform='translateY(0)'">
+          <img src="https://picsum.photos/id/29/280/160" alt="sustainable gadget prototype" style="width: 100%; border-radius: 16px; height: 160px; object-fit: cover;">
+          <h3 style="margin: 1rem 0 0.5rem;">Solar-Powered Charger</h3>
+          <p>Compact gadget design to harness solar energy for outdoor biking trips.</p>
+          <div><span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px; font-size:0.8rem;">AutoCAD</span> <span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px;">Electronics</span></div>
+        </div>
+        <!-- card 3 -->
+        <div style="background: white; border-radius: 20px; padding: 1.2rem; width: 280px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.25s ease;" onmouseenter="this.style.transform='translateY(-8px)'" onmouseleave="this.style.transform='translateY(0)'">
+          <img src="https://picsum.photos/id/113/280/160" alt="nature inspired machine sketch" style="width: 100%; border-radius: 16px; height: 160px; object-fit: cover;">
+          <h3 style="margin: 1rem 0 0.5rem;">Biomimetic Mechanism</h3>
+          <p>Studying bird wing movement to optimize light vehicle suspension.</p>
+          <div><span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px;">Python</span> <span style="background:#e9ecef; padding:0.2rem 0.8rem; border-radius:20px;">3D Modeling</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Godwin Liju – Mechanical Engineering Portfolio</p>
+    <p><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="projects.html">Projects</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <a href="#" class="back-to-top">↑ Back to Top</a>
+</body>
+</html>
